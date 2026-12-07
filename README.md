@@ -1,1 +1,1 @@
-# Dr. Sanjay Kumar — portfolio
+# Dr. Sanjay Nakharu Prasad Kumar — Portfolio
